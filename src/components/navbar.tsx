@@ -10,7 +10,6 @@ import Link from "next/link";
 const NAV_LINKS = [
   { label: "Starter Pack", href: "/starter-pack" },
   { label: "Stuff I Built", href: "/stuff-i-built" },
-  { label: "Blog", href: "/blog" },
   { label: "Free Stuff", href: "#" },
   { label: "Contact Me", href: "/contact" },
 ];

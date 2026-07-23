@@ -29,7 +29,7 @@ export function ThemeToggle() {
     <TooltipProvider>
       <ToggleGroup
         type="single"
-        value={mounted ? theme : undefined}
+        value={mounted ? (theme ?? "") : ""}
         onValueChange={(value) => value && setTheme(value)}
         aria-label="Theme"
       >
